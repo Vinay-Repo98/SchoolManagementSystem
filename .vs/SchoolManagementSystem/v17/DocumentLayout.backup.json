@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\School Management System Project\\Project Files\\SchoolManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43ADECA1-55C1-4218-8512-583C136236CE}|SchoolManagementSystem\\SchoolManagementSystem.csproj|d:\\school management system project\\project files\\schoolmanagementsystem\\schoolmanagementsystem\\adminpanel\\adminhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{43ADECA1-55C1-4218-8512-583C136236CE}|SchoolManagementSystem\\SchoolManagementSystem.csproj|solutionrelative:schoolmanagementsystem\\adminpanel\\adminhome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43ADECA1-55C1-4218-8512-583C136236CE}|SchoolManagementSystem\\SchoolManagementSystem.csproj|d:\\school management system project\\project files\\schoolmanagementsystem\\schoolmanagementsystem\\adminpanel\\adminhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43ADECA1-55C1-4218-8512-583C136236CE}|SchoolManagementSystem\\SchoolManagementSystem.csproj|solutionrelative:schoolmanagementsystem\\adminpanel\\adminhome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminHome.aspx.cs",
+              "DocumentMoniker": "D:\\School Management System Project\\Project Files\\SchoolManagementSystem\\SchoolManagementSystem\\AdminPanel\\AdminHome.aspx.cs",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\\AdminPanel\\AdminHome.aspx.cs",
+              "ToolTip": "D:\\School Management System Project\\Project Files\\SchoolManagementSystem\\SchoolManagementSystem\\AdminPanel\\AdminHome.aspx.cs",
+              "RelativeToolTip": "SchoolManagementSystem\\AdminPanel\\AdminHome.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T17:11:29.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminHome.aspx",
+              "DocumentMoniker": "D:\\School Management System Project\\Project Files\\SchoolManagementSystem\\SchoolManagementSystem\\AdminPanel\\AdminHome.aspx",
+              "RelativeDocumentMoniker": "SchoolManagementSystem\\AdminPanel\\AdminHome.aspx",
+              "ToolTip": "D:\\School Management System Project\\Project Files\\SchoolManagementSystem\\SchoolManagementSystem\\AdminPanel\\AdminHome.aspx",
+              "RelativeToolTip": "SchoolManagementSystem\\AdminPanel\\AdminHome.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-15T17:11:24.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
